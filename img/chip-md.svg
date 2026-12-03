@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" fill="none">
+  <defs>
+    <linearGradient id="chip" x1="260" y1="135" x2="460" y2="345" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#163B63"/>
+      <stop offset="1" stop-color="#0B1D33"/>
+    </linearGradient>
+    <filter id="glow" x="170" y="65" width="380" height="350" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+  </defs>
+  <path d="M75 110h78l38 38h61M645 110h-78l-38 38h-61M75 370h78l38-38h61M645 370h-78l-38-38h-61" stroke="#48C9E8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M112 110V83m0 314v-27m496-260V83m0 314v-27M152 240h63m290 0h63" stroke="#48C9E8" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="112" cy="83" r="5" fill="#7BE5F7"/>
+  <circle cx="608" cy="83" r="5" fill="#7BE5F7"/>
+  <circle cx="112" cy="397" r="5" fill="#7BE5F7"/>
+  <circle cx="608" cy="397" r="5" fill="#7BE5F7"/>
+  <rect x="235" y="100" width="250" height="280" rx="34" fill="#39BCE0" opacity=".2" filter="url(#glow)"/>
+  <path d="M278 112h164l42 42v172l-42 42H278l-42-42V154l42-42Z" fill="url(#chip)" stroke="#63D8F0" stroke-width="3"/>
+  <path d="M294 132h132l38 38v140l-38 38H294l-38-38V170l38-38Z" stroke="#2B91B8" stroke-width="2"/>
+  <path d="M278 177h-31m31 42h-42m42 42h-42m42 42h-31m164-126h31m-31 42h42m-42 42h42m-42 42h31M310 112V88m50 24V77m50 35V88m-100 268v24m50-24v35m50-35v24" stroke="#63D8F0" stroke-width="3" stroke-linecap="round"/>
+  <path d="M332 199v82h-19v-49l-18 25h-2l-18-25v49h-19v-82h18l20 28 20-28h18Zm14 0h29c25 0 43 17 43 41s-18 41-43 41h-29v-82Zm20 18v46h9c14 0 23-9 23-23s-9-23-23-23h-9Z" fill="#E8F8FC"/>
+  <circle cx="360" cy="307" r="3" fill="#7BE5F7"/>
+</svg>
