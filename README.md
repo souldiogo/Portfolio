@@ -24,8 +24,6 @@ O site possui uma interface moderna, responsiva e organizada, com foco na experi
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-181717?style=flat-square&logo=github&logoColor=white)
 
 ## Funcionalidades
 
@@ -38,16 +36,7 @@ O site possui uma interface moderna, responsiva e organizada, com foco na experi
 - Visualização do currículo em PDF.
 - Links para redes profissionais e contato.
 
-## Projetos em destaque
-
-| Projeto | Descrição | Status |
-|---|---|---|
-| [FITZONE](https://github.com/souldiogo/FITZONE) | Loja de produtos e acessórios esportivos. | Disponível |
-| [Conversor de Arquivos](https://github.com/souldiogo/Conversor-arquivos) | Ferramenta de conversão de arquivos desenvolvida em Python. | Disponível |
-| Assistente IANAY | Assistente virtual com comandos por voz e automação de tarefas. | Em desenvolvimento |
-
 ## Autor
-
 <table>
   <tr>
     <td align="center">
