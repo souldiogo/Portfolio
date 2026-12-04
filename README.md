@@ -3,7 +3,7 @@
 
 ---
 ## 🔗 **LINK**
-- ✔ https://souldiogo.github.io/Fitzone/
+- ✔ souldiogo.github.io/Portfolio/
 ---
 
 ## 👨‍💻 Autor
