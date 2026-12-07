@@ -55,32 +55,5 @@ O portfólio foi desenvolvido com HTML, CSS e JavaScript, com uma interface resp
 
 ## Desenvolvedor
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/souldiogo">
-        <img src="https://github.com/souldiogo.png" width="100" height="100" alt="Marcos Diogo"/>
-      </a>
-    </td>
-    <td>
-      <b>Marcos Diogo</b><br>
-      Desenvolvedor web e entusiasta de tecnologia.<br><br>
-      <a href="https://github.com/souldiogo">
-        <img src="https://img.shields.io/badge/GitHub-souldiogo-181717?style=flat&logo=github" alt="GitHub"/>
-      </a>
-      <a href="https://www.linkedin.com/in/marcosccastro">
-        <img src="https://img.shields.io/badge/LinkedIn-Marcos_Diogo-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-      </a>
-    </td>
-  </tr>
-</table>
-
----
-
-<div align="center">
-
-**Aprender, construir e evoluir.**
-
-Desenvolvido por Marcos Diogo.
 
 </div>
