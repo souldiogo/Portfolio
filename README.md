@@ -54,6 +54,20 @@ O portfólio foi desenvolvido com HTML, CSS e JavaScript, com uma interface resp
 ---
 
 ## Desenvolvedor
-
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/souldiogo">
+        <img src="https://github.com/souldiogo.png" width="100" height="100" style="border-radius:50%" alt="Foto de souldiogo"/>
+      </a>
+    </td>
+    <td>
+      <b>souldiogo</b><br/>
+      <a href="https://github.com/souldiogo">
+        <img src="https://img.shields.io/badge/GitHub-souldiogo-181717?style=flat&logo=github" alt="GitHub"/>
+      </a>
+    </td>
+  </tr>
+</table>
 
 </div>
